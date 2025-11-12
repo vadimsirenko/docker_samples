@@ -1,0 +1,2 @@
+ docker build -t vasire/airflow:3.1.2 .
+ docker image push vasire/airflow:3.1.2
